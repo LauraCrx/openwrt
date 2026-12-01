@@ -1,5 +1,7 @@
 name: Build rockchip 6.18 firmware
-on: [workflow_dispatch]
+on:
+  workflow_call:
+  workflow_dispatch:
 
 jobs:
     build:
